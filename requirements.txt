@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+open-ephys-python-tools
+PyWavelets
+scipy
+statsmodels
