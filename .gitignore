@@ -1,0 +1,23 @@
+# Dados Open Ephys
+*.continuous
+*.dat
+*.oebin
+Record Node*/
+
+# Spike sorting grande
+*.npy
+templates.npy
+pc_features.npy
+
+# Vídeos
+*.mp4
+*.avi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# VS Code
+.vscode/
