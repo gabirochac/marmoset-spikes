@@ -5,3 +5,4 @@ open-ephys-python-tools
 PyWavelets
 scipy
 statsmodels
+ipywidgets
