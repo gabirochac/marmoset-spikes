@@ -75,6 +75,6 @@ Raw data (`.continuous`, `.dat`, `.oebin`, etc.) and intermediate results (`*.np
 
 ## Citation
 
-If this code is useful for your work, please cite the thesis:
+If this code is useful for your work, please cite:
 
-> Rocha de Carvalho, G. *Vigilance responses and hippocampal activity induced by auditory and visual stimuli in marmosets (Callithrix jacchus)*. Master's thesis.
+> 
