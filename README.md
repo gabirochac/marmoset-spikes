@@ -29,7 +29,7 @@ The analysis code lives in the [`hippocampal_spikes`](src/hippocampal_spikes) pa
 Requires Python 3 and Jupyter.
 
 ```bash
-git clone https://github.com/<username>/marmoset-hippocampal-spikes.git
+git clone https://github.com/gabirochac/marmoset-hippocampal-spikes.git
 cd marmoset-hippocampal-spikes
 
 python -m venv .venv
@@ -75,6 +75,6 @@ Raw data (`.continuous`, `.dat`, `.oebin`, etc.) and intermediate results (`*.np
 
 ## Citation
 
-If this code is useful for your work, please cite the thesis:
+If this code is useful for your work, please cite:
 
-> Rocha de Carvalho, G. *Vigilance responses and hippocampal activity induced by auditory and visual stimuli in marmosets (Callithrix jacchus)*. Master's thesis.
+> 
