@@ -2,7 +2,7 @@ numpy
 pandas
 matplotlib
 open-ephys-python-tools
-PyWavelets
+PyWavelets==1.7.0
 scipy
 statsmodels
 ipywidgets
