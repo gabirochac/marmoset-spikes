@@ -29,7 +29,7 @@ The analysis code lives in the [`hippocampal_spikes`](src/hippocampal_spikes) pa
 Requires Python 3 and Jupyter.
 
 ```bash
-git clone https://github.com/<username>/marmoset-hippocampal-spikes.git
+git clone https://github.com/gabirochac/marmoset-hippocampal-spikes.git
 cd marmoset-hippocampal-spikes
 
 python -m venv .venv
