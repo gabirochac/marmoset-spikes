@@ -3,6 +3,7 @@
 Electrophysiology analysis pipeline used in the master's thesis:
 
 **Vigilance responses and hippocampal activity induced by auditory and visual stimuli in marmosets (*Callithrix jacchus*)**
+
 Supervised by **Andressa Radiske**.
 
 This repository contains the code to detect and sort spikes from extracellular recordings and to analyze neuronal responses to stimuli (raster plots, PSTHs, and response-based neuron classification).
