@@ -1,10 +1,11 @@
-# Marmoset Hippocampal Spikes
+# Marmoset Spikes
 
 Electrophysiology analysis pipeline used in the master's thesis:
 
 **Vigilance responses and hippocampal activity induced by auditory and visual stimuli in marmosets (*Callithrix jacchus*)**
+Supervised by **Andressa Radiske**.
 
-This repository contains the code to detect and sort spikes from extracellular hippocampal recordings and to analyze neuronal responses to stimuli (raster plots, PSTHs, and response-based neuron classification).
+This repository contains the code to detect and sort spikes from extracellular recordings and to analyze neuronal responses to stimuli (raster plots, PSTHs, and response-based neuron classification).
 
 ## Overview
 
@@ -29,8 +30,8 @@ The analysis code lives in the [`hippocampal_spikes`](src/hippocampal_spikes) pa
 Requires Python 3 and Jupyter.
 
 ```bash
-git clone https://github.com/gabirochac/marmoset-hippocampal-spikes.git
-cd marmoset-hippocampal-spikes
+git clone https://github.com/gabirochac/marmoset-spikes.git
+cd marmoset-spikes
 
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
@@ -69,9 +70,10 @@ requirements.txt
 
 Raw data (`.continuous`, `.dat`, `.oebin`, etc.) and intermediate results (`*.npy`) are **not** version-controlled because of their size. Please contact the author for information on data access.
 
-## Author
+## Author & Supervision
 
-**Gabriele Rocha de Carvalho**
+- **Author:** Gabriele Rocha de Carvalho
+- **Supervisor:** Andressa Radiske
 
 ## Citation
 
